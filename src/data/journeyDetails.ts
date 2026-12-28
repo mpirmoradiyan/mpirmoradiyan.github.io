@@ -240,7 +240,7 @@ export const details: Record<string, StopDetail> = {
           "The problem: 5G promises very low latency, the delay between sending a message and getting it through. When the delay suddenly gets high, engineers want two things. They want to catch it, and they want to know why it happened, so they can fix the right thing.",
           "I worked with measurements from an Ericsson test network. First I trained a random forest classifier to flag the high-latency moments. Then, for the \"why\" part, I used causal Bayesian networks. The PC algorithm learns a graph of which measurements influence which, and from that graph you can estimate how much each one actually causes the latency to change, not just how much it moves together with it.",
           "The classifier could flag a good share of the high-latency cases, and the causal analysis pointed to a small set of network measurements as the main drivers of the delay. The biggest lesson for me was the gap between \"correlated with\" and \"causes\". It's easy to say and surprisingly hard to get right with real data.",
-          "The data belongs to Ericsson and is confidential, so the published report renames the variables and only describes the data in general terms.",
+          "The data belongs to Ericsson, so the report below replaces the internal variable names with general descriptions, and the result figures use numbered features.",
         ],
       },
     ],
@@ -248,9 +248,9 @@ export const details: Record<string, StopDetail> = {
       title: "Thesis report",
       items: [
         {
-          label: "Anomaly detection and causal inference in 5G mobile networks (PDF)",
-          href: "/docs/2021_Pirmoradiyan_MSc_thesis_anomaly_detection_causal_inference_5G.pdf",
-          note: "Master's thesis, Linköping University, 2021 (LIU-IDA/STAT-A--21/040--SE). The public university version.",
+          label: "Causal inference of predicted end-2-end latency on 5G-Smart factory testbed (PDF)",
+          href: "/docs/2021_Pirmoradiyan_MSc_thesis_causal_inference_latency_5G_smart_factory.pdf",
+          note: "Master's thesis, Linköping University, 2021. An extended version of the report, with the test setup and separate results for stationary and moving devices.",
         },
       ],
     },
