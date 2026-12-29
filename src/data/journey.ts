@@ -39,8 +39,8 @@ export const journey: Stop[] = [
     story: "A move to Sweden and a new language for the same curiosity: statistics, machine learning, and a thesis with Ericsson Research on anomaly detection and causal inference in 5G networks.",
   },
   {
-    years: "2022 – today", kind: "work", title: "AI Lead & Computer Vision Engineer", slug: "arboair", org: "Arboair AB", place: "Linköping, Sweden",
+    years: "2022 – today", kind: "work", title: "Computer Vision Engineer", slug: "arboair", org: "Arboair AB", place: "Linköping, Sweden",
     url: "https://arboair.com", image: "/images/work/drone-tree-crowns-closeup.jpg", imageAlt: "Close-up drone image of a forest road between a young plantation and mature trees, with each tree crown outlined and coloured by species",
-    story: "Teaching machines to read forests from drone and aerial imagery: segmentation, geospatial ML, and leading the company's AI work.",
+    story: "Teaching machines to read forests from drone and aerial imagery: segmentation, geospatial ML, and taking models to production.",
   },
 ];

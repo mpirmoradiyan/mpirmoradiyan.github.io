@@ -1,6 +1,6 @@
 export const profile = {
   name: "Mohsen Pirmoradiyan",
-  role: "AI Lead & Computer Vision Engineer",
+  role: "Computer Vision Engineer",
   location: "Linköping, Sweden",
   email: "mohsenpirmoradian@gmail.com",
   github: "https://github.com/mpirmoradiyan",
@@ -31,7 +31,7 @@ export const chapters = [
     title: "Reading the forest from above",
     place: "Arboair AB, Linköping",
     text: "Computer vision for drone and aerial imagery of forests: I designed and lead the company's computer-vision platform and the models that map tree species and forest damage.",
-    carries: "Deep learning, geospatial ML, and leading AI work end to end.",
+    carries: "Deep learning, geospatial ML, and taking models to production.",
   },
 ];
 

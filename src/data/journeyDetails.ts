@@ -267,12 +267,12 @@ export const details: Record<string, StopDetail> = {
 
   arboair: {
     intro:
-      "Since 2022 I've worked at Arboair, a Swedish company that analyses forests from drone and aerial images. I joined as a computer-vision engineer and now lead the company's AI work.",
+      "Since 2022 I've worked at Arboair, a Swedish company that analyses forests from drone and aerial images. I work there as a computer-vision engineer.",
     facts: [
-      { label: "Role", value: "AI Lead & Computer Vision Engineer" },
+      { label: "Role", value: "Computer Vision Engineer" },
       { label: "Since", value: "February 2022" },
       { label: "Where", value: "Linköping, Sweden" },
-      { label: "Focus", value: "Segmentation, geospatial ML, leading AI work" },
+      { label: "Focus", value: "Segmentation, geospatial ML, models in production" },
     ],
     explainer: {
       title: "What does forest analytics from above mean?",
@@ -288,7 +288,6 @@ export const details: Record<string, StopDetail> = {
           "Designed and lead the company's computer-vision platform, from training data to models running in production.",
           "Train deep-learning segmentation models for tree species and forest damage.",
           "Work on the geospatial side that turns pixel predictions into maps.",
-          "Lead the AI work across the team.",
         ],
       },
     ],
